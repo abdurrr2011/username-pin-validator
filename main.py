@@ -1,16 +1,11 @@
-import time
-from validator import validate_username, validate_pin
+from validator import validate_pin, validate_username
 
 
 def main():
     username = validate_username()
-    pin = validate_pin()
-
-    time.sleep(2)
-
-    print("\nCongratulations!")
-    print(f"Your username is '{username}'")
-    print(f"Your PIN-Code is '{pin}'")
+    validate_pin()
+    print(f"Username verified: {username}")
+    print("PIN code verified.")
 
 
 if __name__ == "__main__":
